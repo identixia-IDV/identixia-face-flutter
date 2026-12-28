@@ -1,6 +1,6 @@
 name: identixia_facesdk
 description: "Identixia FaceSDK for Flutter: on-device face recognition, face detection, and liveness detection."
-version: 2.0.1
+version: 2.0.3
 homepage: https://identixia.com
 repository: https://github.com/identixia-IDV/identixia-face-flutter
 environment:
