@@ -1,0 +1,17 @@
+group 'com.identixia.facesdk'
+version '2.0.1'
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.7.3' }
+}
+apply plugin: 'com.android.library'
+android {
+    namespace 'com.identixia.facesdk.flutter'
+    compileSdk 35
+    defaultConfig { minSdk 24 }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    // The app packages the release AAR; the plugin compiles against its classes.
+    compileOnly files('libs/identixia-facesdk-classes.jar')
+}
