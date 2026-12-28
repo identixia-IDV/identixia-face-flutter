@@ -12,6 +12,6 @@ android {
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies {
-    // The app packages the release AAR; the plugin compiles against its classes.
-    compileOnly files('libs/identixia-facesdk-classes.jar')
+    // Ship the native SDK with the plugin so apps do not need a local AAR.
+    api files('libs/identixia-facesdk-android-core.aar')
 }
