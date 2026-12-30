@@ -1,5 +1,10 @@
 # Identixia FaceSDK for Flutter
 
+Flutter plugin for face recognition, liveness detection, and biometric verification across mobile and desktop.
+
+<!-- identixia-sample-links -->
+See the [Identixia Face SDK sample apps](https://github.com/identixia-IDV/identixia-face-samples) for platform examples and [release downloads](https://github.com/identixia-IDV/identixia-face-samples/releases).
+
 On-device face recognition, face detection, and liveness detection.
 
 ## Install
