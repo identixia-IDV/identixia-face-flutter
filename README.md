@@ -11,7 +11,7 @@ dependencies:
   identixia_facesdk:
     git:
       url: https://github.com/identixia-IDV/identixia-face-flutter
-      ref: v2.0.4
+      ref: v2.0.4-fix.1
 ```
 
 The plugin brings the native SDK for Android and iOS. Your app adds nothing to its Gradle files or Podfile.

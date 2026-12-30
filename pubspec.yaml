@@ -10,7 +10,6 @@ dependencies:
   flutter:
     sdk: flutter
   ffi: ^2.1.0
-  ffi: ^2.1.0
 flutter:
   plugin:
     platforms:
@@ -19,12 +18,6 @@ flutter:
         pluginClass: IdentixiaFacesdkPlugin
       ios:
         pluginClass: IdentixiaFacesdkPlugin
-      macos:
-        ffiPlugin: true
-      windows:
-        ffiPlugin: true
-      linux:
-        ffiPlugin: true
       macos:
         ffiPlugin: true
       windows:
