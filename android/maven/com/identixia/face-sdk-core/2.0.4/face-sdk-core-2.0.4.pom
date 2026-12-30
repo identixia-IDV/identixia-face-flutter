@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.identixia</groupId>
+  <artifactId>face-sdk-core</artifactId>
+  <version>2.0.4</version>
+  <packaging>aar</packaging>
+  <name>Identixia Face SDK core</name>
+  <description>Identixia Face SDK native libraries and JNI bindings for Android.</description>
+  <url>https://identixia.com</url>
+  <licenses>
+    <license>
+      <name>Identixia commercial license</name>
+      <url>https://identixia.com/license</url>
+    </license>
+  </licenses>
+</project>

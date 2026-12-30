@@ -1,1 +1,0 @@
-framework module IdentixiaFaceSDK { umbrella header "identixia_face.h" export * module * { export * } }

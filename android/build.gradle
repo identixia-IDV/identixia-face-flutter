@@ -1,10 +1,15 @@
 group 'com.identixia.facesdk'
-version '2.0.3'
+version '2.0.4'
 buildscript {
     repositories { google(); mavenCentral() }
     dependencies { classpath 'com.android.tools.build:gradle:8.7.3' }
 }
 apply plugin: 'com.android.library'
+
+// The SDK AAR ships in this plugin as a Maven repository; every project of the app resolves it from here.
+def identixiaMaven = file("maven").toURI()
+rootProject.allprojects { repositories { maven { url identixiaMaven } } }
+
 android {
     namespace 'com.identixia.facesdk.flutter'
     compileSdk 35
@@ -12,6 +17,5 @@ android {
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies {
-    // Ship the native SDK with the plugin so apps do not need a local AAR.
-    api files('libs/identixia-facesdk-android-core.aar')
+    api 'com.identixia:face-sdk-core:2.0.4'
 }
